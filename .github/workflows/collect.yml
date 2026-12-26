@@ -2,13 +2,13 @@ name: Collect Bluesky Snapshot
 
 on:
   schedule:
-    - cron: "30 * * * *"   # every hour at :30 UTC
+    - cron: "06 * * * *"   # every hour at :06 UTC
   workflow_dispatch:        # lets you trigger a run manually
 
 permissions:
   contents: write
  
- 
+
 jobs:
   collect:
     runs-on: ubuntu-latest
